@@ -1,3 +1,9 @@
+com/csu/deg2friendTwice$Job2Reducer$1.class
+com/csu/deg2friendTwice.class
 com/csu/WordCount$IntSumReducer.class
-com/csu/WordCount$TokenizerMapper.class
 com/csu/WordCount.class
+com/csu/deg2friendTwice$Job2Mapper.class
+com/csu/deg2friendTwice$Job1Mapper.class
+com/csu/WordCount$TokenizerMapper.class
+com/csu/deg2friendTwice$Job1Reducer.class
+com/csu/deg2friendTwice$Job2Reducer.class
